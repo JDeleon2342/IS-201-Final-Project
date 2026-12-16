@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "aboutme.html",
+    "href": "aboutme.html",
+    "title": "Résumé & About Me",
+    "section": "",
+    "text": "Hi, I’m Jose De Leon, a Senior majoring in Statistics at BYU. I’m passionate about sports analytics, weather pattern analysis, chess, video games, text mining and I enjoy working on projects that combine analytical thinking, clear communication, and practical problem‑solving. My goal is to continue developing strong technical skills while contributing to meaningful, well‑designed work."
+  },
+  {
+    "objectID": "aboutme.html#introduction",
+    "href": "aboutme.html#introduction",
+    "title": "Résumé & About Me",
+    "section": "",
+    "text": "Hi, I’m Jose De Leon, a Senior majoring in Statistics at BYU. I’m passionate about sports analytics, weather pattern analysis, chess, video games, text mining and I enjoy working on projects that combine analytical thinking, clear communication, and practical problem‑solving. My goal is to continue developing strong technical skills while contributing to meaningful, well‑designed work."
+  },
+  {
+    "objectID": "aboutme.html#education",
+    "href": "aboutme.html#education",
+    "title": "Résumé & About Me",
+    "section": "Education",
+    "text": "Education\n\nBrigham Young University\n\nDegree: BS in Statistics, Emphasis: Data Science\nExpected Graduation: Dec 2026\nHonors: Statistics Department Scholarship Recipient\nRelevant Coursework: Statistical Modeling, Linear & Logistic Regression, Probability & Inference, Linear Algebra, Multivariate Calculus, Object-Oriented Programming, R, Python, SQL, Tableau, Analysis of Correlated Data, Bayesian Statistics, Data Wrangling and Cleaning"
+  },
+  {
+    "objectID": "aboutme.html#experience",
+    "href": "aboutme.html#experience",
+    "title": "Résumé & About Me",
+    "section": "Experience",
+    "text": "Experience\n\nResearch Assistant, NLP Hymn Classification Pipeline — BYU Stats Department\n\nDeveloping a text-mining pipeline to discover prominent Atonement Theories in hymnals and other church text.\nBuilt R pipelines with tidytext, n-gram tokenization, and log-based ratios for word rarity.\nBuilt a Python benchmark of 30 hymn couplets that compares zero-shot SBERT embeddings, four large language models, and 12 human raters against reference labels.\nTracked API cost and run-to-run consistency for repeated LLM runs, and wrote the code that merges all sources into one analysis table.\nOngoing project.\n\n\n\nLinear Regression Analysis on Defensive Metrics — STAT 330, BYU\n\nBuilt linear regression models to study the effect of defensive metrics on team winning percentage\nCollected, cleaned, and analyzed baseball data, implementing regression diagnostics in R\nProvided actionable statistical insights into defensive performance and team outcomes\n\n\n\nBaseball Statistics Analysis — STAT 250, BYU\n\nCollected and merged multiple baseball datasets for integrated analysis\nVisualized relationships between WHIP, ERA, and home run rates using ggplot2 and dplyr\nDrew statistical inferences on league performance and exit-velocity trends\n\n\n\nTemperature Sensitivity Study — STAT 230, BYU\n\nDesigned and conducted an experiment with 24 participants to evaluate temperature perception by time of day and gender\nPerformed t-tests and power analysis in R to evaluate statistical significance\nSummarized findings through clear data visualizations and written interpretations"
+  },
+  {
+    "objectID": "aboutme.html#skills",
+    "href": "aboutme.html#skills",
+    "title": "Résumé & About Me",
+    "section": "Skills",
+    "text": "Skills\n\nProgramming & Technical\n\nPython\nR\nSQL\nGit & GitHub\nMarkdown\nTableau\n\n\n\nTools & Technologies\n\nJupyter\nRStudio\nData visualization tools (ggplot2, Tableau)\nVS Code\nData Cleaning and Processing Workflows\n\n\n\nSoft Skills\n\nClear technical communication\nPublic speaking and presentations\nCollaboration in research and team settings\nAnalytical problem-solving"
+  },
+  {
+    "objectID": "aboutme.html#get-to-know-me",
+    "href": "aboutme.html#get-to-know-me",
+    "title": "Résumé & About Me",
+    "section": "Get to Know Me",
+    "text": "Get to Know Me\nOutside of academics and work, I enjoy:\n\nPlaying chess casually and other puzzle games\nVideo games as a way to unwind and connect with friends\nCleveland sports, especially baseball, and watching and analyzing movies\n\nFun fact: I enjoy food and love to try a multitude of different restaurants and cultural food."
+  },
+  {
+    "objectID": "aboutme.html#image",
+    "href": "aboutme.html#image",
+    "title": "Résumé & About Me",
+    "section": "Image",
+    "text": "Image\nHere’s a photo that represents me:\n\n\n\nA photo of me"
+  }
+]

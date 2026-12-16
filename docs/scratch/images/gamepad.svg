@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="t d">
+  <title id="t">Game controller</title>
+  <desc id="d">An original drawing of a purple game controller with a cross-shaped directional pad and four colored buttons.</desc>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c4ad0"/>
+      <stop offset="1" stop-color="#3b2a85"/>
+    </linearGradient>
+  </defs>
+  <!-- shoulder buttons -->
+  <rect x="48" y="22" width="62" height="16" rx="8" fill="#2a1f63"/>
+  <rect x="210" y="22" width="62" height="16" rx="8" fill="#2a1f63"/>
+  <!-- body -->
+  <path d="M70 46 H250 C288 46 310 84 304 132 C299 170 276 182 258 168 C244 157 238 140 222 140 H98 C82 140 76 157 62 168 C44 182 21 170 16 132 C10 84 32 46 70 46 Z"
+        fill="url(#body)" stroke="#1d1447" stroke-width="4"/>
+  <!-- d-pad -->
+  <g fill="#14102e">
+    <rect x="62" y="80" width="18" height="52" rx="4"/>
+    <rect x="45" y="97" width="52" height="18" rx="4"/>
+  </g>
+  <circle cx="71" cy="106" r="5" fill="#3b2a85"/>
+  <!-- face buttons -->
+  <circle cx="249" cy="84" r="11" fill="#ffd166" stroke="#1d1447" stroke-width="2"/>
+  <circle cx="249" cy="128" r="11" fill="#06d6a0" stroke="#1d1447" stroke-width="2"/>
+  <circle cx="227" cy="106" r="11" fill="#4cc9f0" stroke="#1d1447" stroke-width="2"/>
+  <circle cx="271" cy="106" r="11" fill="#ef476f" stroke="#1d1447" stroke-width="2"/>
+  <!-- center buttons -->
+  <rect x="132" y="92" width="22" height="8" rx="4" fill="#14102e"/>
+  <rect x="166" y="92" width="22" height="8" rx="4" fill="#14102e"/>
+  <!-- sticks -->
+  <circle cx="132" cy="122" r="12" fill="#14102e"/>
+  <circle cx="188" cy="122" r="12" fill="#14102e"/>
+  <circle cx="132" cy="122" r="7" fill="#3b2a85"/>
+  <circle cx="188" cy="122" r="7" fill="#3b2a85"/>
+</svg>
