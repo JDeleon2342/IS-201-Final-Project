@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: docs
+  # Copy the hand-written scratch page and the app into docs/ when you render
+  resources:
+    - "scratch/**"
+    - "app/**"
+
+website:
+  title: "Jose De Leon"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: aboutme.qmd
+        text: Résumé & About Me
+      - href: tutorial.qmd
+        text: Prophet Tutorial
+      - href: data_aq.qmd
+        text: Data Acquisition Blog
+
+format:
+  html:
+    theme: cosmo

@@ -1,0 +1,15 @@
+Apply these two small changes to your existing data_aq.qmd (I did not copy the whole file):
+
+1. Put this at the very top of the file, above the first "# Scraping Steam's..." line:
+
+---
+title: "Data Acquisition Blog"
+---
+
+2. Rename the image file  steam_price output.png  to  steam_price_output.png
+   and change this line:
+   ![](steam_price output.png)
+   to:
+   ![Boxplot of Steam game prices](steam_price_output.png)
+
+(Spaces in image filenames can break the link when the site is rendered.)

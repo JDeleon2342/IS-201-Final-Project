@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Press Start | Jose De Leon</title>
+  <link rel="stylesheet" href="css/games.css">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+  <!-- navigation back to the professional pages -->
+  <div class="topnav" id="top-of-page">
+    <div class="topnav-inner">
+      <span class="brand">Press Start</span>
+      <a href="../index.html">Home</a>
+      <a href="../aboutme.html">Résumé &amp; About Me</a>
+      <a href="../tutorial.html">Prophet Tutorial</a>
+      <a href="../data_aq.html">Data Acquisition Blog</a>
+    </div>
+  </div>
+
+  <div class="page">
+
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Press Start</h1>
+        <p class="tagline">A small corner of the internet about video games: what makes them fun, how big the industry is, and a snake game I built with an AI helper.</p>
+        <p>
+          <a class="button" href="#sales-graph">Jump to the sales graph</a>
+          <a class="button secondary" href="../app/pixel-snake.html">Play Pixel Snake</a>
+        </p>
+      </div>
+      <div class="hero-image">
+        <img src="images/gamepad.svg" alt="Drawing of a purple game controller with a directional pad and four colored buttons">
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>A quick tour of game genres</h2>
+      <p>Games come in a lot of flavors. Here are a few genres, with some well-known examples of each.</p>
+      <ol class="genres">
+        <li><span>Puzzle and strategy</span>
+          <ul>
+            <li>Chess</li>
+            <li>Tetris</li>
+            <li>Portal</li>
+          </ul>
+        </li>
+        <li><span>Adventure</span>
+          <ul>
+            <li>The Legend of Zelda</li>
+            <li>Super Mario Bros.</li>
+          </ul>
+        </li>
+        <li><span>Building and simulation</span>
+          <ul>
+            <li>Minecraft</li>
+            <li>Civilization</li>
+            <li>The Sims</li>
+          </ul>
+        </li>
+        <li><span>Sports</span>
+          <ul>
+            <li>Baseball and football franchises</li>
+            <li>Racing games</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>How we got here</h2>
+      <p>From a few blinking dots in the 1940s to worldwide online play, this video covers the history of the industry.</p>
+      <div class="video-wrap">
+        <iframe
+          src="https://www.youtube.com/embed/ISxdVwPpQfY"
+          title="The History of Video Games: From 1947 to 2022"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="card" id="sales-graph">
+      <h2>Video game sales, interactive</h2>
+      <p>This is a live Tableau Public dashboard. Hover over the marks for details, and click items to filter.</p>
+      <div class="viz-wrap">
+        <tableau-viz
+          id="tableauViz"
+          src="https://public.tableau.com/views/video_games_sales_17132918891570/Dashboard1"
+          width="100%"
+          height="720"
+          toolbar="bottom"
+          hide-tabs>
+        </tableau-viz>
+      </div>
+      <p class="caption">Source: public Tableau Public dashboard on video game sales.</p>
+      <p><a href="#top-of-page">Back to the top</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Play something</h2>
+      <p>I built <strong>Pixel Snake</strong> with an AI assistant and kept adjusting it until it felt right. It has levels that add walls and speed, a golden apple that lets you pass through walls for a short time, sound, and two color themes. It works with arrow keys, WASD, swipes, or on-screen buttons.</p>
+      <p><a class="button" href="../app/pixel-snake.html">Open Pixel Snake</a></p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <p>Made by Jose De Leon. <a href="../index.html">Back to my portfolio</a></p>
+  </div>
+
+</body>
+</html>
