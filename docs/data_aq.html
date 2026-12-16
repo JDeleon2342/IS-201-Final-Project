@@ -139,9 +139,12 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<ol start="2" type="1">
-<li>Rename the image file steam_price output.png to steam_price_output.png and change this line: <img src="steam_price output.png" class="img-fluid"> to: <img src="steam_price_output.png" class="img-fluid" alt="Boxplot of Steam game prices"></li>
-</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="steam_price_output.png" class="img-fluid figure-img"></p>
+<figcaption>Boxplot of Steam game prices</figcaption>
+</figure>
+</div>
 <section id="scraping-steams-topselling-games-my-first-curated-dataset" class="level1">
 <h1>Scraping Steam’s Top‑Selling Games: My First Curated Dataset</h1>
 <p>For this Stat 386 project, I wanted to build a dataset that wasn’t already cleaned or packaged for me. I also wanted something fun and something I actually cared about. Since I play games on Steam, I thought it would be interesting to scrape data from the Steam Store and see what I could learn about the games that show up on the “Top Sellers” list.</p>
@@ -262,7 +265,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="price-distribution-boxplot" class="level3">
 <h3 class="anchored" data-anchor-id="price-distribution-boxplot">Price Distribution (Boxplot)</h3>
-<p><img src="steam_price output.png" class="img-fluid"></p>
+<p><img src="steam_price_output.png" class="img-fluid"></p>
 <p>The boxplot shows that Steam game prices are heavily right‑skewed. Many games are free or low‑priced, and there are several higher‑priced outliers. This makes sense because the Top Sellers list includes everything from indie games to major AAA releases.</p>
 <hr>
 </section>
@@ -281,22 +284,6 @@ ul.task-list li input[type="checkbox"] {
 <li>Review counts vary a lot, which makes sense because popularity is uneven.</li>
 <li>The dataset only includes top sellers, so it doesn’t represent all Steam games.</li>
 <li>Prices reflect the U.S. storefront and may differ in other regions.</li>
-</ul>
-<hr>
-</section>
-<section id="code-and-resources" class="level2">
-<h2 class="anchored" data-anchor-id="code-and-resources">Code and Resources</h2>
-<p>All of my code and the final dataset are available in my GitHub repository:</p>
-<p><strong><a href="https://github.com/JDeleon2342/steam-data-project">GitHub Repository Link</a></strong></p>
-<p>The repo includes:</p>
-<ul>
-<li><code>steam_scraper.py</code><br>
-</li>
-<li><code>steam_clean.py</code></li>
-<li><code>steam_exploration.ipynb</code></li>
-<li><code>steam_cleaned.csv</code><br>
-</li>
-<li>A README explaining how everything works</li>
 </ul>
 <hr>
 <ul>

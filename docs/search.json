@@ -81,7 +81,7 @@
     "href": "data_aq.html",
     "title": "Data Acquisition Blog",
     "section": "",
-    "text": "Rename the image file steam_price output.png to steam_price_output.png and change this line:  to:"
+    "text": "Boxplot of Steam game prices"
   },
   {
     "objectID": "data_aq.html#why-i-chose-this-project",
@@ -137,14 +137,7 @@
     "href": "data_aq.html#data-quality-notes",
     "title": "Data Acquisition Blog",
     "section": "Data Quality Notes",
-    "text": "Data Quality Notes\nA few things stood out while exploring the dataset:\n\nSome games have missing prices because they haven’t been released yet.\nReview counts vary a lot, which makes sense because popularity is uneven.\nThe dataset only includes top sellers, so it doesn’t represent all Steam games.\nPrices reflect the U.S. storefront and may differ in other regions."
-  },
-  {
-    "objectID": "data_aq.html#code-and-resources",
-    "href": "data_aq.html#code-and-resources",
-    "title": "Data Acquisition Blog",
-    "section": "Code and Resources",
-    "text": "Code and Resources\nAll of my code and the final dataset are available in my GitHub repository:\nGitHub Repository Link\nThe repo includes:\n\nsteam_scraper.py\n\nsteam_clean.py\nsteam_exploration.ipynb\nsteam_cleaned.csv\n\nA README explaining how everything works\n\n\n\nOriginal Source: The dataset was created by scraping publicly available information from the Steam Store’s Top Sellers page. You can view the source here: Steam Top Sellers."
+    "text": "Data Quality Notes\nA few things stood out while exploring the dataset:\n\nSome games have missing prices because they haven’t been released yet.\nReview counts vary a lot, which makes sense because popularity is uneven.\nThe dataset only includes top sellers, so it doesn’t represent all Steam games.\nPrices reflect the U.S. storefront and may differ in other regions.\n\n\n\nOriginal Source: The dataset was created by scraping publicly available information from the Steam Store’s Top Sellers page. You can view the source here: Steam Top Sellers."
   },
   {
     "objectID": "data_aq.html#final-thoughts",
