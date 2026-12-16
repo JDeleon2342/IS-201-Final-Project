@@ -1,3 +1,13 @@
+---
+title: "Data Acquisition Blog"
+---
+
+2. Rename the image file  steam_price output.png  to  steam_price_output.png
+   and change this line:
+   ![](steam_price output.png)
+   to:
+   ![Boxplot of Steam game prices](steam_price_output.png)
+
 # Scraping Steam’s Top‑Selling Games: My First Curated Dataset
 
 For this Stat 386 project, I wanted to build a dataset that wasn’t already cleaned or packaged for me. I also wanted something fun and something I actually cared about. Since I play games on Steam, I thought it would be interesting to scrape data from the Steam Store and see what I could learn about the games that show up on the “Top Sellers” list.
